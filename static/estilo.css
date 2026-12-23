@@ -1,0 +1,229 @@
+/* ===== VARIÁVEIS ===== */
+:root {
+  --fundo: #1e2230;
+  --cartao: #2a3042;
+  --texto: #e8ebf3;
+  --texto-suave: #9aa3bd;
+  --destaque: #4f8cff;
+  --borda: #3a4260;
+}
+
+/* ===== BASE ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--fundo);
+  color: var(--texto);
+  text-align: center;
+  margin: 0;
+  padding: 20px 0 60px;
+}
+
+/* ===== LAYOUT (do jeito que você fez) ===== */
+.area {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.paleta {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+}
+
+.painel {
+  position: absolute;
+  right: 20px;
+  top: 70%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  text-align: left;
+  width: 350px;
+}
+
+.contador {
+  position: absolute;
+  left: 80px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: left;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 35px;
+  margin: 0;
+}
+
+/* ===== CUBO ===== */
+.cubo {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  grid-template-rows: repeat(3, auto);
+  gap: 6px;
+  justify-content: center;
+}
+
+.face {
+  display: grid;
+  grid-template-columns: repeat(3, 40px);
+  grid-template-rows: repeat(3, 40px);
+  gap: 2px;
+}
+
+#face-U { grid-column: 2; grid-row: 1; }
+#face-L { grid-column: 1; grid-row: 2; }
+#face-F { grid-column: 2; grid-row: 2; }
+#face-R { grid-column: 3; grid-row: 2; }
+#face-B { grid-column: 4; grid-row: 2; }
+#face-D { grid-column: 2; grid-row: 3; }
+
+.adesivo {
+  border: 2px solid #222;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.adesivo.centro {
+  cursor: not-allowed;
+}
+
+.adesivo:not(.centro):hover {
+  transform: scale(1.12);
+}
+
+/* ===== CORES ===== */
+.branco   { background-color: white; }
+.amarelo  { background-color: gold; }
+.vermelho { background-color: red; }
+.laranja  { background-color: orange; }
+.verde    { background-color: green; }
+.azul     { background-color: blue; }
+
+/* ===== PALETA ===== */
+.cor-botao {
+  width: 44px;
+  height: 44px;
+  border: 3px solid #222;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.cor-botao.selecionada {
+  outline: 4px solid #1a73e8;
+  outline-offset: 2px;
+}
+
+/* ===== CONTADOR ===== */
+.contador-item {
+  padding: 4px 10px;
+  border-radius: 12px;
+  background-color: #ddd;
+  color: #222;
+  font-size: 14px;
+}
+
+.contador-item.ok   { background-color: #b7f0b7; }
+.contador-item.erro { background-color: #f5a5a5; }
+
+/* ===== CARTÕES E TABELAS (painel da direita) ===== */
+.cartao {
+  background-color: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.cartao h2 {
+  font-size: 1rem;
+  margin: 0 0 10px;
+  color: var(--destaque);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.dica {
+  font-size: 13px;
+  color: var(--texto-suave);
+  margin: 0;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tabela th {
+  text-align: left;
+  color: var(--texto-suave);
+  padding: 6px 8px;
+  border-bottom: 2px solid var(--borda);
+}
+
+.tabela td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.tabela tr:nth-child(even) td {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.imagem-painel {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ===== BOTÕES ===== */
+.controles {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 50px 0;
+}
+
+.controles button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#limpar {
+  background-color: #555d78;
+  color: white;
+}
+
+#resolver {
+  background-color: #1a73e8;
+  color: white;
+}
+
+button:disabled {
+  background-color: #aaa !important;
+  cursor: not-allowed;
+}
+
+/* ===== SOLUÇÃO ===== */
+#solucao {
+  font-size: 1.2rem;
+  font-weight: 600;
+  min-height: 1.5em;
+}

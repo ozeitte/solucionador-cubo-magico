@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>Solucionador de Cubo de Magico</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+    </head>
+    <body>
+        <h1>Solucionador de Cubo Mágico</h1>
+        <div class="area">
+            <div class="coluna-esquerda">
+                <div class="paleta" id="paleta"></div>
+                <div class="contador" id="contador"></div>
+            </div>
+
+            <div class="cubo">
+                <div class="face" id="face-U"></div>
+                <div class="face" id="face-L"></div>
+                <div class="face" id="face-F"></div>
+                <div class="face" id="face-R"></div>
+                <div class="face" id="face-B"></div>
+                <div class="face" id="face-D"></div>
+            </div>
+
+            <aside class="painel">
+                <section class="cartao">
+                    <h2>Como preencher</h2>
+                    <table class="tabela">
+                        <tr><th>Passo</th><th>O que fazer</th></tr>
+                        <tr><td>1</td><td>Escolha uma cor na paleta e clique no adesivo</td></tr>
+                        <tr><td>2</td><td>Comece com branco em cima e verde na frente</td></tr>
+                        <tr><td>3</td><td>Preencha as faces na ordem: laranja, verde, branca e amarela</td></tr>
+                        <tr><td>4</td><td>Com o verde para você, siga para a direita: vermelho e azul</td></tr>
+                    </table>
+                </section>
+
+                <section class="cartao">
+                    <h2>Como segurar o cubo</h2>
+                    <p class="dica">Branco para cima e verde para a frente.</p>
+                </section>
+
+                <section class="cartao">
+                    <h2>Movimentos</h2>
+                    <img src="{{ url_for('static', filename='imagens/1000262891.jpg') }}"
+                        alt="Como girar o cubo" class="imagem-painel" width="100" height="100"> >
+                </section>
+            </aside>
+        </div>
+        
+        <div class="controles">
+            <button id="limpar">Limpar Cubo</button>
+            <button id="resolver">Resolver Cubo</button>
+        </div>
+        <p id="solucao"></p>
+        <script src="{{ url_for('static', filename='script.js') }}"></script>
+    </body>
+</html>
