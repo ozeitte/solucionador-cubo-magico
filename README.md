@@ -31,9 +31,9 @@ python app.py
 
 Depois abra http://127.0.0.1:5000 no navegador.
 
-## Como segurar o cubo
+## Versão de smartphone otimizada
 
-Comece com a face branca para cima e a verde para a frente. A tabela de rotações para ler cada face está no painel da própria página.
+Organizaçao das tabelas e itens que compõem a página organizados em colunas para melhor visualização
 
 ## Autor
 
