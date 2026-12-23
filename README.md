@@ -4,7 +4,7 @@
 
 Aplicação web que resolve o cubo mágico 3x3. Você pinta as cores do seu cubo na tela e o programa mostra a sequência de movimentos para resolvê-lo.
 
-**Site no ar:** [cole aqui o link do Render, quando tiver]
+**Site no ar:** (https://solucionador-cubo-magico.onrender.com/)
 
 ## Como funciona
 
@@ -37,4 +37,4 @@ Comece com a face branca para cima e a verde para a frente. A tabela de rotaçõ
 
 ## Autor
 
-[Caio da Silva Oliveira] - [https://github.com/ozeitte]
+Caio da Silva Oliveira - [Github] https://github.com/ozeitte
